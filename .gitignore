@@ -1,0 +1,21 @@
+# secrets and local environment (never commit these)
+.env
+.env.*
+!.env.example
+.circle/
+recovery_file*
+
+# dependencies and build output
+node_modules/
+dist/
+contracts/out/
+contracts/cache/
+cache/
+out/
+
+# local tooling and logs
+.compass/
+console.jsonl
+traces.jsonl
+*.log
+.DS_Store
